@@ -1,23 +1,21 @@
 {
   "schemaVersion": 1,
-  "seq": 31,
-  "updatedAt": "2026-12-03T08:56:54.933+08:00",
+  "seq": 33,
+  "updatedAt": "2026-12-14T11:21:27.662+08:00",
   "bins": {
     "jinsu": {
       "tickets": [
         "un-01",
         "un-03",
-        "un-04",
         "un-05",
         "un-06",
-        "un-07",
         "un-07",
         "un-08",
         "un-08"
       ],
       "cycle": 2,
       "carryOverSkips": {},
-      "lastRecordId": "R-000028"
+      "lastRecordId": "R-000033"
     },
     "jinzhongsu": {
       "tickets": [
@@ -32,5 +30,5 @@
     }
   },
   "prevStateHash": null,
-  "stateHash": "sha256:23a7059214516c19aba08b5dfd1b118b8a6239aabd55407ee33789ea12a0b624"
+  "stateHash": "sha256:301caf56bb537ed65b702a71a1eb8c098ce194f1456be3b062075b1479e64af2"
 }
