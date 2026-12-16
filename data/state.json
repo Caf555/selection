@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "seq": 35,
-  "updatedAt": "2026-12-16T15:56:43.046+08:00",
+  "seq": 36,
+  "updatedAt": "2026-12-16T15:59:00.999+08:00",
   "bins": {
     "jinsu": {
       "tickets": [
@@ -22,15 +22,14 @@
         "un-03",
         "un-04",
         "un-04",
-        "un-05",
         "un-07",
         "un-08"
       ],
       "cycle": 2,
       "carryOverSkips": {},
-      "lastRecordId": "R-000034"
+      "lastRecordId": "R-000036"
     }
   },
   "prevStateHash": null,
-  "stateHash": "sha256:49b09681e517a45c88d1cbb105893b4496390effec8785d31b6d9c1caa94d295"
+  "stateHash": "sha256:1df4c8ea63d5d73555b288b83ba362887c9f0f46fbdd81b8a40d10e6907a6060"
 }
